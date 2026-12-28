@@ -4,9 +4,22 @@
 // Difficulty: 800
 // Topic: C++ fundamentals
 // Solved: 2026-12-28
+// Standard: C++17
 // Time: -
 // Space: -
 
-// live test 5428e354-6a33-4b63-a772-dac4f14b7f23
-#include <iostream>
-int main(){ std::cout << "OK\n"; }
+
+#include <stdio.h>
+
+int main() {
+    int w;
+    scanf("%d", &w);
+
+    if (w>2 && w%2==0) {
+        printf("YES\n");
+    } else {
+        printf("NO\n");
+    }
+
+    return 0;
+}
